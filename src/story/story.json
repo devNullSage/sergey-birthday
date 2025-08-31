@@ -1,0 +1,73 @@
+{
+  "startScene": "apartmentNight",
+  "scenes": {
+    "apartmentNight": {
+      "background": "/assets/apartment-night.jpg",
+      "dialogue": [
+        {
+          "character": "???",
+          "text": "Узнай правду о судьбе в ночь рождения... Пройди три узла..."
+        }
+      ],
+      "choices": [
+        {
+          "text": "Подойти к монитору",
+          "nextScene": "monitor"
+        },
+        {
+          "text": "Взять открытку со стола",
+          "nextScene": "postcard"
+        },
+        {
+          "text": "Посмотреть в окно",
+          "nextScene": "window"
+        }
+      ]
+    },
+    "monitor": {
+      "background": "/assets/monitor-close-up.jpg",
+      "dialogue": [
+        {
+          "character": "Агент Пыли",
+          "text": "Сигнал нестабилен. Ядро повреждено. Нужна перезагрузка."
+        }
+      ],
+      "choices": [
+        {
+          "text": "Вернуться",
+          "nextScene": "apartmentNight"
+        }
+      ]
+    },
+    "postcard": {
+      "background": "/assets/postcard-close-up.jpg",
+      "dialogue": [
+        {
+          "character": "Мысли",
+          "text": "Схема метро... или чего-то посложнее. Три красные точки выделяются."
+        }
+      ],
+      "choices": [
+        {
+          "text": "Вернуться",
+          "nextScene": "apartmentNight"
+        }
+      ]
+    },
+    "window": {
+      "background": "/assets/window-view.jpg",
+      "dialogue": [
+        {
+          "character": "Мысли",
+          "text": "Город никогда не спит. Огни... как нейроны гигантского мозга."
+        }
+      ],
+      "choices": [
+        {
+          "text": "Вернуться",
+          "nextScene": "apartmentNight"
+        }
+      ]
+    }
+  }
+}
